@@ -1,1 +1,1262 @@
-[]
+[
+ {
+  "date": "2026-11-02",
+  "metal": "aluminium",
+  "usd_t": 3095,
+  "eurusd": 1.1212,
+  "eur_kg": 2.7604
+ },
+ {
+  "date": "2026-11-02",
+  "metal": "cuivre",
+  "usd_t": 14380,
+  "eurusd": 1.1212,
+  "eur_kg": 12.8255
+ },
+ {
+  "date": "2026-11-02",
+  "metal": "etain",
+  "usd_t": 49520,
+  "eurusd": 1.1212,
+  "eur_kg": 44.167
+ },
+ {
+  "date": "2026-11-02",
+  "metal": "nickel",
+  "usd_t": 15260,
+  "eurusd": 1.1212,
+  "eur_kg": 13.6104
+ },
+ {
+  "date": "2026-11-02",
+  "metal": "plomb",
+  "usd_t": 1869.5,
+  "eurusd": 1.1212,
+  "eur_kg": 1.6674
+ },
+ {
+  "date": "2026-11-02",
+  "metal": "zinc",
+  "usd_t": 3935,
+  "eurusd": 1.1212,
+  "eur_kg": 3.5096
+ },
+ {
+  "date": "2026-11-03",
+  "metal": "aluminium",
+  "usd_t": 3082,
+  "eurusd": 1.1182,
+  "eur_kg": 2.7562
+ },
+ {
+  "date": "2026-11-03",
+  "metal": "cuivre",
+  "usd_t": 14110.5,
+  "eurusd": 1.1182,
+  "eur_kg": 12.6189
+ },
+ {
+  "date": "2026-11-03",
+  "metal": "etain",
+  "usd_t": 47905,
+  "eurusd": 1.1182,
+  "eur_kg": 42.8412
+ },
+ {
+  "date": "2026-11-03",
+  "metal": "nickel",
+  "usd_t": 15200,
+  "eurusd": 1.1182,
+  "eur_kg": 13.5933
+ },
+ {
+  "date": "2026-11-03",
+  "metal": "plomb",
+  "usd_t": 1862,
+  "eurusd": 1.1182,
+  "eur_kg": 1.6652
+ },
+ {
+  "date": "2026-11-03",
+  "metal": "zinc",
+  "usd_t": 3869,
+  "eurusd": 1.1182,
+  "eur_kg": 3.46
+ },
+ {
+  "date": "2026-11-04",
+  "metal": "aluminium",
+  "usd_t": 3135,
+  "eurusd": 1.1264,
+  "eur_kg": 2.7832
+ },
+ {
+  "date": "2026-11-04",
+  "metal": "cuivre",
+  "usd_t": 14201,
+  "eurusd": 1.1264,
+  "eur_kg": 12.6074
+ },
+ {
+  "date": "2026-11-04",
+  "metal": "etain",
+  "usd_t": 48125,
+  "eurusd": 1.1264,
+  "eur_kg": 42.7246
+ },
+ {
+  "date": "2026-11-04",
+  "metal": "nickel",
+  "usd_t": 15465,
+  "eurusd": 1.1264,
+  "eur_kg": 13.7296
+ },
+ {
+  "date": "2026-11-04",
+  "metal": "plomb",
+  "usd_t": 1858,
+  "eurusd": 1.1264,
+  "eur_kg": 1.6495
+ },
+ {
+  "date": "2026-11-04",
+  "metal": "zinc",
+  "usd_t": 3875,
+  "eurusd": 1.1264,
+  "eur_kg": 3.4402
+ },
+ {
+  "date": "2026-11-05",
+  "metal": "aluminium",
+  "usd_t": 3160,
+  "eurusd": 1.1226,
+  "eur_kg": 2.8149
+ },
+ {
+  "date": "2026-11-05",
+  "metal": "cuivre",
+  "usd_t": 14110,
+  "eurusd": 1.1226,
+  "eur_kg": 12.569
+ },
+ {
+  "date": "2026-11-05",
+  "metal": "etain",
+  "usd_t": 48100,
+  "eurusd": 1.1226,
+  "eur_kg": 42.847
+ },
+ {
+  "date": "2026-11-05",
+  "metal": "nickel",
+  "usd_t": 16100,
+  "eurusd": 1.1226,
+  "eur_kg": 14.3417
+ },
+ {
+  "date": "2026-11-05",
+  "metal": "plomb",
+  "usd_t": 1866.5,
+  "eurusd": 1.1226,
+  "eur_kg": 1.6627
+ },
+ {
+  "date": "2026-11-05",
+  "metal": "zinc",
+  "usd_t": 3877,
+  "eurusd": 1.1226,
+  "eur_kg": 3.4536
+ },
+ {
+  "date": "2026-11-06",
+  "metal": "aluminium",
+  "usd_t": 3117,
+  "eurusd": 1.1169,
+  "eur_kg": 2.7908
+ },
+ {
+  "date": "2026-11-06",
+  "metal": "cuivre",
+  "usd_t": 13955,
+  "eurusd": 1.1169,
+  "eur_kg": 12.4944
+ },
+ {
+  "date": "2026-11-06",
+  "metal": "etain",
+  "usd_t": 46325,
+  "eurusd": 1.1169,
+  "eur_kg": 41.4764
+ },
+ {
+  "date": "2026-11-06",
+  "metal": "nickel",
+  "usd_t": 16095,
+  "eurusd": 1.1169,
+  "eur_kg": 14.4104
+ },
+ {
+  "date": "2026-11-06",
+  "metal": "plomb",
+  "usd_t": 1857,
+  "eurusd": 1.1169,
+  "eur_kg": 1.6626
+ },
+ {
+  "date": "2026-11-06",
+  "metal": "zinc",
+  "usd_t": 3759,
+  "eurusd": 1.1169,
+  "eur_kg": 3.3656
+ },
+ {
+  "date": "2026-11-09",
+  "metal": "aluminium",
+  "usd_t": 3147,
+  "eurusd": 1.1192,
+  "eur_kg": 2.8118
+ },
+ {
+  "date": "2026-11-09",
+  "metal": "cuivre",
+  "usd_t": 14030,
+  "eurusd": 1.1192,
+  "eur_kg": 12.5357
+ },
+ {
+  "date": "2026-11-09",
+  "metal": "etain",
+  "usd_t": 46350,
+  "eurusd": 1.1192,
+  "eur_kg": 41.4135
+ },
+ {
+  "date": "2026-11-09",
+  "metal": "nickel",
+  "usd_t": 16190,
+  "eurusd": 1.1192,
+  "eur_kg": 14.4657
+ },
+ {
+  "date": "2026-11-09",
+  "metal": "plomb",
+  "usd_t": 1854,
+  "eurusd": 1.1192,
+  "eur_kg": 1.6565
+ },
+ {
+  "date": "2026-11-09",
+  "metal": "zinc",
+  "usd_t": 3754,
+  "eurusd": 1.1192,
+  "eur_kg": 3.3542
+ },
+ {
+  "date": "2026-11-10",
+  "metal": "aluminium",
+  "usd_t": 3137,
+  "eurusd": 1.1215,
+  "eur_kg": 2.7971
+ },
+ {
+  "date": "2026-11-10",
+  "metal": "cuivre",
+  "usd_t": 13992,
+  "eurusd": 1.1215,
+  "eur_kg": 12.4761
+ },
+ {
+  "date": "2026-11-10",
+  "metal": "etain",
+  "usd_t": 46345,
+  "eurusd": 1.1215,
+  "eur_kg": 41.3241
+ },
+ {
+  "date": "2026-11-10",
+  "metal": "nickel",
+  "usd_t": 15875,
+  "eurusd": 1.1215,
+  "eur_kg": 14.1551
+ },
+ {
+  "date": "2026-11-10",
+  "metal": "plomb",
+  "usd_t": 1846,
+  "eurusd": 1.1215,
+  "eur_kg": 1.646
+ },
+ {
+  "date": "2026-11-10",
+  "metal": "zinc",
+  "usd_t": 3768,
+  "eurusd": 1.1215,
+  "eur_kg": 3.3598
+ },
+ {
+  "date": "2026-11-11",
+  "metal": "aluminium",
+  "usd_t": 3223.5,
+  "eurusd": 1.1132,
+  "eur_kg": 2.8957
+ },
+ {
+  "date": "2026-11-11",
+  "metal": "cuivre",
+  "usd_t": 13875.5,
+  "eurusd": 1.1132,
+  "eur_kg": 12.4645
+ },
+ {
+  "date": "2026-11-11",
+  "metal": "etain",
+  "usd_t": 47200,
+  "eurusd": 1.1132,
+  "eur_kg": 42.4003
+ },
+ {
+  "date": "2026-11-11",
+  "metal": "nickel",
+  "usd_t": 15930,
+  "eurusd": 1.1132,
+  "eur_kg": 14.3101
+ },
+ {
+  "date": "2026-11-11",
+  "metal": "plomb",
+  "usd_t": 1845,
+  "eurusd": 1.1132,
+  "eur_kg": 1.6574
+ },
+ {
+  "date": "2026-11-11",
+  "metal": "zinc",
+  "usd_t": 3794,
+  "eurusd": 1.1132,
+  "eur_kg": 3.4082
+ },
+ {
+  "date": "2026-11-12",
+  "metal": "aluminium",
+  "usd_t": 3155.5,
+  "eurusd": 1.1088,
+  "eur_kg": 2.8459
+ },
+ {
+  "date": "2026-11-12",
+  "metal": "cuivre",
+  "usd_t": 13712,
+  "eurusd": 1.1088,
+  "eur_kg": 12.3665
+ },
+ {
+  "date": "2026-11-12",
+  "metal": "etain",
+  "usd_t": 46650,
+  "eurusd": 1.1088,
+  "eur_kg": 42.0725
+ },
+ {
+  "date": "2026-11-12",
+  "metal": "nickel",
+  "usd_t": 16010,
+  "eurusd": 1.1088,
+  "eur_kg": 14.439
+ },
+ {
+  "date": "2026-11-12",
+  "metal": "plomb",
+  "usd_t": 1843,
+  "eurusd": 1.1088,
+  "eur_kg": 1.6622
+ },
+ {
+  "date": "2026-11-12",
+  "metal": "zinc",
+  "usd_t": 3760.5,
+  "eurusd": 1.1088,
+  "eur_kg": 3.3915
+ },
+ {
+  "date": "2026-11-13",
+  "metal": "aluminium",
+  "usd_t": 3150.5,
+  "eurusd": 1.1051,
+  "eur_kg": 2.8509
+ },
+ {
+  "date": "2026-11-13",
+  "metal": "cuivre",
+  "usd_t": 13610,
+  "eurusd": 1.1051,
+  "eur_kg": 12.3156
+ },
+ {
+  "date": "2026-11-13",
+  "metal": "etain",
+  "usd_t": 48295,
+  "eurusd": 1.1051,
+  "eur_kg": 43.7019
+ },
+ {
+  "date": "2026-11-13",
+  "metal": "nickel",
+  "usd_t": 16025,
+  "eurusd": 1.1051,
+  "eur_kg": 14.501
+ },
+ {
+  "date": "2026-11-13",
+  "metal": "plomb",
+  "usd_t": 1853,
+  "eurusd": 1.1051,
+  "eur_kg": 1.6768
+ },
+ {
+  "date": "2026-11-13",
+  "metal": "zinc",
+  "usd_t": 3745,
+  "eurusd": 1.1051,
+  "eur_kg": 3.3888
+ },
+ {
+  "date": "2026-11-16",
+  "metal": "aluminium",
+  "usd_t": 3332,
+  "eurusd": 1.1014,
+  "eur_kg": 3.0252
+ },
+ {
+  "date": "2026-11-16",
+  "metal": "cuivre",
+  "usd_t": 13375,
+  "eurusd": 1.1014,
+  "eur_kg": 12.1436
+ },
+ {
+  "date": "2026-11-16",
+  "metal": "etain",
+  "usd_t": 46895,
+  "eurusd": 1.1014,
+  "eur_kg": 42.5776
+ },
+ {
+  "date": "2026-11-16",
+  "metal": "nickel",
+  "usd_t": 15805,
+  "eurusd": 1.1014,
+  "eur_kg": 14.3499
+ },
+ {
+  "date": "2026-11-16",
+  "metal": "plomb",
+  "usd_t": 1856,
+  "eurusd": 1.1014,
+  "eur_kg": 1.6851
+ },
+ {
+  "date": "2026-11-16",
+  "metal": "zinc",
+  "usd_t": 3848,
+  "eurusd": 1.1014,
+  "eur_kg": 3.4937
+ },
+ {
+  "date": "2026-11-17",
+  "metal": "aluminium",
+  "usd_t": 3060.5,
+  "eurusd": 1.0993,
+  "eur_kg": 2.784
+ },
+ {
+  "date": "2026-11-17",
+  "metal": "cuivre",
+  "usd_t": 13225.5,
+  "eurusd": 1.0993,
+  "eur_kg": 12.0308
+ },
+ {
+  "date": "2026-11-17",
+  "metal": "etain",
+  "usd_t": 46650,
+  "eurusd": 1.0993,
+  "eur_kg": 42.4361
+ },
+ {
+  "date": "2026-11-17",
+  "metal": "nickel",
+  "usd_t": 15790,
+  "eurusd": 1.0993,
+  "eur_kg": 14.3637
+ },
+ {
+  "date": "2026-11-17",
+  "metal": "plomb",
+  "usd_t": 1840,
+  "eurusd": 1.0993,
+  "eur_kg": 1.6738
+ },
+ {
+  "date": "2026-11-17",
+  "metal": "zinc",
+  "usd_t": 3776,
+  "eurusd": 1.0993,
+  "eur_kg": 3.4349
+ },
+ {
+  "date": "2026-11-18",
+  "metal": "aluminium",
+  "usd_t": 3095,
+  "eurusd": 1.0963,
+  "eur_kg": 2.8231
+ },
+ {
+  "date": "2026-11-18",
+  "metal": "cuivre",
+  "usd_t": 12750,
+  "eurusd": 1.0963,
+  "eur_kg": 11.63
+ },
+ {
+  "date": "2026-11-18",
+  "metal": "etain",
+  "usd_t": 42050,
+  "eurusd": 1.0963,
+  "eur_kg": 38.3563
+ },
+ {
+  "date": "2026-11-18",
+  "metal": "nickel",
+  "usd_t": 15800,
+  "eurusd": 1.0963,
+  "eur_kg": 14.4121
+ },
+ {
+  "date": "2026-11-18",
+  "metal": "plomb",
+  "usd_t": 1831,
+  "eurusd": 1.0963,
+  "eur_kg": 1.6702
+ },
+ {
+  "date": "2026-11-18",
+  "metal": "zinc",
+  "usd_t": 3732,
+  "eurusd": 1.0963,
+  "eur_kg": 3.4042
+ },
+ {
+  "date": "2026-11-19",
+  "metal": "aluminium",
+  "usd_t": 3105,
+  "eurusd": 1.0998,
+  "eur_kg": 2.8232
+ },
+ {
+  "date": "2026-11-19",
+  "metal": "cuivre",
+  "usd_t": 12570,
+  "eurusd": 1.0998,
+  "eur_kg": 11.4294
+ },
+ {
+  "date": "2026-11-19",
+  "metal": "etain",
+  "usd_t": 42200,
+  "eurusd": 1.0998,
+  "eur_kg": 38.3706
+ },
+ {
+  "date": "2026-11-19",
+  "metal": "nickel",
+  "usd_t": 15425,
+  "eurusd": 1.0998,
+  "eur_kg": 14.0253
+ },
+ {
+  "date": "2026-11-19",
+  "metal": "plomb",
+  "usd_t": 1822,
+  "eurusd": 1.0998,
+  "eur_kg": 1.6567
+ },
+ {
+  "date": "2026-11-19",
+  "metal": "zinc",
+  "usd_t": 3714.5,
+  "eurusd": 1.0998,
+  "eur_kg": 3.3774
+ },
+ {
+  "date": "2026-11-20",
+  "metal": "aluminium",
+  "usd_t": 3184.5,
+  "eurusd": 1.0982,
+  "eur_kg": 2.8997
+ },
+ {
+  "date": "2026-11-20",
+  "metal": "cuivre",
+  "usd_t": 12230.5,
+  "eurusd": 1.0982,
+  "eur_kg": 11.1369
+ },
+ {
+  "date": "2026-11-20",
+  "metal": "etain",
+  "usd_t": 41160,
+  "eurusd": 1.0982,
+  "eur_kg": 37.4795
+ },
+ {
+  "date": "2026-11-20",
+  "metal": "nickel",
+  "usd_t": 15310,
+  "eurusd": 1.0982,
+  "eur_kg": 13.941
+ },
+ {
+  "date": "2026-11-20",
+  "metal": "plomb",
+  "usd_t": 1825,
+  "eurusd": 1.0982,
+  "eur_kg": 1.6618
+ },
+ {
+  "date": "2026-11-20",
+  "metal": "zinc",
+  "usd_t": 3670,
+  "eurusd": 1.0982,
+  "eur_kg": 3.3418
+ },
+ {
+  "date": "2026-11-23",
+  "metal": "aluminium",
+  "usd_t": 3201.5,
+  "eurusd": 1.0946,
+  "eur_kg": 2.9248
+ },
+ {
+  "date": "2026-11-23",
+  "metal": "cuivre",
+  "usd_t": 12165,
+  "eurusd": 1.0946,
+  "eur_kg": 11.1136
+ },
+ {
+  "date": "2026-11-23",
+  "metal": "etain",
+  "usd_t": 41250,
+  "eurusd": 1.0946,
+  "eur_kg": 37.685
+ },
+ {
+  "date": "2026-11-23",
+  "metal": "nickel",
+  "usd_t": 15215,
+  "eurusd": 1.0946,
+  "eur_kg": 13.9001
+ },
+ {
+  "date": "2026-11-23",
+  "metal": "plomb",
+  "usd_t": 1788,
+  "eurusd": 1.0946,
+  "eur_kg": 1.6335
+ },
+ {
+  "date": "2026-11-23",
+  "metal": "zinc",
+  "usd_t": 3630.5,
+  "eurusd": 1.0946,
+  "eur_kg": 3.3167
+ },
+ {
+  "date": "2026-11-24",
+  "metal": "aluminium",
+  "usd_t": 3120.5,
+  "eurusd": 1.096,
+  "eur_kg": 2.8472
+ },
+ {
+  "date": "2026-11-24",
+  "metal": "cuivre",
+  "usd_t": 12035,
+  "eurusd": 1.096,
+  "eur_kg": 10.9808
+ },
+ {
+  "date": "2026-11-24",
+  "metal": "etain",
+  "usd_t": 40825,
+  "eurusd": 1.096,
+  "eur_kg": 37.2491
+ },
+ {
+  "date": "2026-11-24",
+  "metal": "nickel",
+  "usd_t": 15060,
+  "eurusd": 1.096,
+  "eur_kg": 13.7409
+ },
+ {
+  "date": "2026-11-24",
+  "metal": "plomb",
+  "usd_t": 1786,
+  "eurusd": 1.096,
+  "eur_kg": 1.6296
+ },
+ {
+  "date": "2026-11-24",
+  "metal": "zinc",
+  "usd_t": 3665,
+  "eurusd": 1.096,
+  "eur_kg": 3.344
+ },
+ {
+  "date": "2026-11-25",
+  "metal": "aluminium",
+  "usd_t": 2849,
+  "eurusd": 1.0943,
+  "eur_kg": 2.6035
+ },
+ {
+  "date": "2026-11-25",
+  "metal": "cuivre",
+  "usd_t": 11703,
+  "eurusd": 1.0943,
+  "eur_kg": 10.6945
+ },
+ {
+  "date": "2026-11-25",
+  "metal": "etain",
+  "usd_t": 38200,
+  "eurusd": 1.0943,
+  "eur_kg": 34.9082
+ },
+ {
+  "date": "2026-11-25",
+  "metal": "nickel",
+  "usd_t": 15035,
+  "eurusd": 1.0943,
+  "eur_kg": 13.7394
+ },
+ {
+  "date": "2026-11-25",
+  "metal": "plomb",
+  "usd_t": 1792,
+  "eurusd": 1.0943,
+  "eur_kg": 1.6376
+ },
+ {
+  "date": "2026-11-25",
+  "metal": "zinc",
+  "usd_t": 3520.5,
+  "eurusd": 1.0943,
+  "eur_kg": 3.2171
+ },
+ {
+  "date": "2026-11-26",
+  "metal": "aluminium",
+  "usd_t": 2980,
+  "eurusd": 1.0978,
+  "eur_kg": 2.7145
+ },
+ {
+  "date": "2026-11-26",
+  "metal": "cuivre",
+  "usd_t": 11965,
+  "eurusd": 1.0978,
+  "eur_kg": 10.8991
+ },
+ {
+  "date": "2026-11-26",
+  "metal": "etain",
+  "usd_t": 38425,
+  "eurusd": 1.0978,
+  "eur_kg": 35.0018
+ },
+ {
+  "date": "2026-11-26",
+  "metal": "nickel",
+  "usd_t": 15665,
+  "eurusd": 1.0978,
+  "eur_kg": 14.2694
+ },
+ {
+  "date": "2026-11-26",
+  "metal": "plomb",
+  "usd_t": 1844,
+  "eurusd": 1.0978,
+  "eur_kg": 1.6797
+ },
+ {
+  "date": "2026-11-26",
+  "metal": "zinc",
+  "usd_t": 3646,
+  "eurusd": 1.0978,
+  "eur_kg": 3.3212
+ },
+ {
+  "date": "2026-11-27",
+  "metal": "aluminium",
+  "usd_t": 2983,
+  "eurusd": 1.0966,
+  "eur_kg": 2.7202
+ },
+ {
+  "date": "2026-11-27",
+  "metal": "cuivre",
+  "usd_t": 12311.5,
+  "eurusd": 1.0966,
+  "eur_kg": 11.227
+ },
+ {
+  "date": "2026-11-27",
+  "metal": "etain",
+  "usd_t": 40275,
+  "eurusd": 1.0966,
+  "eur_kg": 36.7272
+ },
+ {
+  "date": "2026-11-27",
+  "metal": "nickel",
+  "usd_t": 15745,
+  "eurusd": 1.0966,
+  "eur_kg": 14.358
+ },
+ {
+  "date": "2026-11-27",
+  "metal": "plomb",
+  "usd_t": 1840,
+  "eurusd": 1.0966,
+  "eur_kg": 1.6779
+ },
+ {
+  "date": "2026-11-27",
+  "metal": "zinc",
+  "usd_t": 3677,
+  "eurusd": 1.0966,
+  "eur_kg": 3.3531
+ },
+ {
+  "date": "2026-11-30",
+  "metal": "aluminium",
+  "usd_t": 2929,
+  "eurusd": 1.0899,
+  "eur_kg": 2.6874
+ },
+ {
+  "date": "2026-11-30",
+  "metal": "cuivre",
+  "usd_t": 12177,
+  "eurusd": 1.0899,
+  "eur_kg": 11.1726
+ },
+ {
+  "date": "2026-11-30",
+  "metal": "etain",
+  "usd_t": 40525,
+  "eurusd": 1.0899,
+  "eur_kg": 37.1823
+ },
+ {
+  "date": "2026-11-30",
+  "metal": "nickel",
+  "usd_t": 15720,
+  "eurusd": 1.0899,
+  "eur_kg": 14.4233
+ },
+ {
+  "date": "2026-11-30",
+  "metal": "plomb",
+  "usd_t": 1835,
+  "eurusd": 1.0899,
+  "eur_kg": 1.6836
+ },
+ {
+  "date": "2026-11-30",
+  "metal": "zinc",
+  "usd_t": 3715,
+  "eurusd": 1.0899,
+  "eur_kg": 3.4086
+ },
+ {
+  "date": "2026-12-01",
+  "metal": "aluminium",
+  "usd_t": 2905,
+  "eurusd": 1.0909,
+  "eur_kg": 2.6629
+ },
+ {
+  "date": "2026-12-01",
+  "metal": "cuivre",
+  "usd_t": 12292,
+  "eurusd": 1.0909,
+  "eur_kg": 11.2678
+ },
+ {
+  "date": "2026-12-01",
+  "metal": "etain",
+  "usd_t": 41050,
+  "eurusd": 1.0909,
+  "eur_kg": 37.6295
+ },
+ {
+  "date": "2026-12-01",
+  "metal": "nickel",
+  "usd_t": 16030,
+  "eurusd": 1.0909,
+  "eur_kg": 14.6943
+ },
+ {
+  "date": "2026-12-01",
+  "metal": "plomb",
+  "usd_t": 1843,
+  "eurusd": 1.0909,
+  "eur_kg": 1.6894
+ },
+ {
+  "date": "2026-12-01",
+  "metal": "zinc",
+  "usd_t": 3707,
+  "eurusd": 1.0909,
+  "eur_kg": 3.3981
+ },
+ {
+  "date": "2026-12-02",
+  "metal": "aluminium",
+  "usd_t": 2961,
+  "eurusd": 1.0864,
+  "eur_kg": 2.7255
+ },
+ {
+  "date": "2026-12-02",
+  "metal": "cuivre",
+  "usd_t": 12296.5,
+  "eurusd": 1.0864,
+  "eur_kg": 11.3186
+ },
+ {
+  "date": "2026-12-02",
+  "metal": "etain",
+  "usd_t": 41900,
+  "eurusd": 1.0864,
+  "eur_kg": 38.5677
+ },
+ {
+  "date": "2026-12-02",
+  "metal": "nickel",
+  "usd_t": 15650,
+  "eurusd": 1.0864,
+  "eur_kg": 14.4054
+ },
+ {
+  "date": "2026-12-02",
+  "metal": "plomb",
+  "usd_t": 1856,
+  "eurusd": 1.0864,
+  "eur_kg": 1.7084
+ },
+ {
+  "date": "2026-12-02",
+  "metal": "zinc",
+  "usd_t": 3711,
+  "eurusd": 1.0864,
+  "eur_kg": 3.4159
+ },
+ {
+  "date": "2026-12-03",
+  "metal": "aluminium",
+  "usd_t": 2910.5,
+  "eurusd": 1.083,
+  "eur_kg": 2.6874
+ },
+ {
+  "date": "2026-12-03",
+  "metal": "cuivre",
+  "usd_t": 12276.5,
+  "eurusd": 1.083,
+  "eur_kg": 11.3356
+ },
+ {
+  "date": "2026-12-03",
+  "metal": "etain",
+  "usd_t": 43000,
+  "eurusd": 1.083,
+  "eur_kg": 39.7045
+ },
+ {
+  "date": "2026-12-03",
+  "metal": "nickel",
+  "usd_t": 15625,
+  "eurusd": 1.083,
+  "eur_kg": 14.4275
+ },
+ {
+  "date": "2026-12-03",
+  "metal": "plomb",
+  "usd_t": 1837.5,
+  "eurusd": 1.083,
+  "eur_kg": 1.6967
+ },
+ {
+  "date": "2026-12-03",
+  "metal": "zinc",
+  "usd_t": 3525.5,
+  "eurusd": 1.083,
+  "eur_kg": 3.2553
+ },
+ {
+  "date": "2026-12-04",
+  "metal": "aluminium",
+  "usd_t": 2997.5,
+  "eurusd": 1.0803,
+  "eur_kg": 2.7747
+ },
+ {
+  "date": "2026-12-04",
+  "metal": "cuivre",
+  "usd_t": 12106.5,
+  "eurusd": 1.0803,
+  "eur_kg": 11.2066
+ },
+ {
+  "date": "2026-12-04",
+  "metal": "etain",
+  "usd_t": 41700,
+  "eurusd": 1.0803,
+  "eur_kg": 38.6004
+ },
+ {
+  "date": "2026-12-04",
+  "metal": "nickel",
+  "usd_t": 15430,
+  "eurusd": 1.0803,
+  "eur_kg": 14.2831
+ },
+ {
+  "date": "2026-12-04",
+  "metal": "plomb",
+  "usd_t": 1860,
+  "eurusd": 1.0803,
+  "eur_kg": 1.7217
+ },
+ {
+  "date": "2026-12-04",
+  "metal": "zinc",
+  "usd_t": 3538.5,
+  "eurusd": 1.0803,
+  "eur_kg": 3.2755
+ },
+ {
+  "date": "2026-12-07",
+  "metal": "aluminium",
+  "usd_t": 2960.5,
+  "eurusd": 1.0864,
+  "eur_kg": 2.7251
+ },
+ {
+  "date": "2026-12-07",
+  "metal": "cuivre",
+  "usd_t": 12075.5,
+  "eurusd": 1.0864,
+  "eur_kg": 11.1152
+ },
+ {
+  "date": "2026-12-07",
+  "metal": "etain",
+  "usd_t": 41100,
+  "eurusd": 1.0864,
+  "eur_kg": 37.8314
+ },
+ {
+  "date": "2026-12-07",
+  "metal": "nickel",
+  "usd_t": 15270,
+  "eurusd": 1.0864,
+  "eur_kg": 14.0556
+ },
+ {
+  "date": "2026-12-07",
+  "metal": "plomb",
+  "usd_t": 1857,
+  "eurusd": 1.0864,
+  "eur_kg": 1.7093
+ },
+ {
+  "date": "2026-12-07",
+  "metal": "zinc",
+  "usd_t": 3506,
+  "eurusd": 1.0864,
+  "eur_kg": 3.2272
+ },
+ {
+  "date": "2026-12-08",
+  "metal": "aluminium",
+  "usd_t": 2949,
+  "eurusd": 1.0847,
+  "eur_kg": 2.7187
+ },
+ {
+  "date": "2026-12-08",
+  "metal": "cuivre",
+  "usd_t": 12095.5,
+  "eurusd": 1.0847,
+  "eur_kg": 11.151
+ },
+ {
+  "date": "2026-12-08",
+  "metal": "etain",
+  "usd_t": 42200,
+  "eurusd": 1.0847,
+  "eur_kg": 38.9048
+ },
+ {
+  "date": "2026-12-08",
+  "metal": "nickel",
+  "usd_t": 15065,
+  "eurusd": 1.0847,
+  "eur_kg": 13.8886
+ },
+ {
+  "date": "2026-12-08",
+  "metal": "plomb",
+  "usd_t": 1858,
+  "eurusd": 1.0847,
+  "eur_kg": 1.7129
+ },
+ {
+  "date": "2026-12-08",
+  "metal": "zinc",
+  "usd_t": 3481,
+  "eurusd": 1.0847,
+  "eur_kg": 3.2092
+ },
+ {
+  "date": "2026-12-09",
+  "metal": "aluminium",
+  "usd_t": 2980,
+  "eurusd": 1.0882,
+  "eur_kg": 2.7385
+ },
+ {
+  "date": "2026-12-09",
+  "metal": "cuivre",
+  "usd_t": 12195,
+  "eurusd": 1.0882,
+  "eur_kg": 11.2066
+ },
+ {
+  "date": "2026-12-09",
+  "metal": "etain",
+  "usd_t": 42010,
+  "eurusd": 1.0882,
+  "eur_kg": 38.605
+ },
+ {
+  "date": "2026-12-09",
+  "metal": "nickel",
+  "usd_t": 15160,
+  "eurusd": 1.0882,
+  "eur_kg": 13.9313
+ },
+ {
+  "date": "2026-12-09",
+  "metal": "plomb",
+  "usd_t": 1883.5,
+  "eurusd": 1.0882,
+  "eur_kg": 1.7308
+ },
+ {
+  "date": "2026-12-09",
+  "metal": "zinc",
+  "usd_t": 3503.5,
+  "eurusd": 1.0882,
+  "eur_kg": 3.2195
+ },
+ {
+  "date": "2026-12-10",
+  "metal": "aluminium",
+  "usd_t": 3080,
+  "eurusd": 1.0856,
+  "eur_kg": 2.8371
+ },
+ {
+  "date": "2026-12-10",
+  "metal": "cuivre",
+  "usd_t": 12270,
+  "eurusd": 1.0856,
+  "eur_kg": 11.3025
+ },
+ {
+  "date": "2026-12-10",
+  "metal": "etain",
+  "usd_t": 42125,
+  "eurusd": 1.0856,
+  "eur_kg": 38.8034
+ },
+ {
+  "date": "2026-12-10",
+  "metal": "nickel",
+  "usd_t": 15240,
+  "eurusd": 1.0856,
+  "eur_kg": 14.0383
+ },
+ {
+  "date": "2026-12-10",
+  "metal": "plomb",
+  "usd_t": 1909,
+  "eurusd": 1.0856,
+  "eur_kg": 1.7585
+ },
+ {
+  "date": "2026-12-10",
+  "metal": "zinc",
+  "usd_t": 3550,
+  "eurusd": 1.0856,
+  "eur_kg": 3.2701
+ },
+ {
+  "date": "2026-12-11",
+  "metal": "aluminium",
+  "usd_t": 2975,
+  "eurusd": 1.0828,
+  "eur_kg": 2.7475
+ },
+ {
+  "date": "2026-12-11",
+  "metal": "cuivre",
+  "usd_t": 12007,
+  "eurusd": 1.0828,
+  "eur_kg": 11.0888
+ },
+ {
+  "date": "2026-12-11",
+  "metal": "etain",
+  "usd_t": 41400,
+  "eurusd": 1.0828,
+  "eur_kg": 38.2342
+ },
+ {
+  "date": "2026-12-11",
+  "metal": "nickel",
+  "usd_t": 15025,
+  "eurusd": 1.0828,
+  "eur_kg": 13.8761
+ },
+ {
+  "date": "2026-12-11",
+  "metal": "plomb",
+  "usd_t": 1872.5,
+  "eurusd": 1.0828,
+  "eur_kg": 1.7293
+ },
+ {
+  "date": "2026-12-11",
+  "metal": "zinc",
+  "usd_t": 3495,
+  "eurusd": 1.0828,
+  "eur_kg": 3.2277
+ }
+]
