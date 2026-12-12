@@ -1,0 +1,56 @@
+# Met à jour data/cours.json avec les cours LME du jour (westmetall.com).
+# Se lance tout seul du lundi au vendredi, et à la main via l'onglet « Actions ».
+name: Mise à jour des cours
+
+on:
+  schedule:
+    # GitHub utilise l'heure UTC. 19h à Paris = 18h UTC en hiver, 17h UTC en été.
+    # On lance donc aux deux horaires : le 2e passage ne trouve rien de nouveau
+    # et ne fait aucun commit (pas de doublon).
+    - cron: '0 17 * * 1-5'
+    - cron: '0 18 * * 1-5'
+  workflow_dispatch:
+    inputs:
+      depuis:
+        description: 'Récupérer les cours depuis cette date (AAAA-MM-JJ). Laisser vide = 14 derniers jours.'
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+
+concurrency:
+  group: maj-cours
+  cancel-in-progress: false
+
+jobs:
+  maj:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Récupérer les cours sur westmetall
+        env:
+          DEPUIS: ${{ github.event.inputs.depuis }}
+        run: |
+          if [ -n "$DEPUIS" ]; then
+            node scripts/maj-cours.mjs --depuis "$DEPUIS"
+          else
+            node scripts/maj-cours.mjs
+          fi
+
+      - name: Enregistrer data/cours.json s'il a changé
+        run: |
+          if git diff --quiet -- data/cours.json; then
+            echo "Aucun changement : pas de commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/cours.json
+          git commit -m "Cours LME du $(date -u +%d/%m/%Y)"
+          git push

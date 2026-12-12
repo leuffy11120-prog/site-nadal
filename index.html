@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Prix des métaux chez Nadal – Narbonne</title>
+  <meta name="description" content="Estimation du prix de rachat des métaux chez Nadal à Narbonne, calculée à partir des cours LME, et prix réellement relevés.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#0b3d6b" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#121417" media="(prefers-color-scheme: dark)">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icone.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/icone-180.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="lien-evitement" href="#contenu">Aller au contenu</a>
+
+  <header class="entete">
+    <div class="conteneur">
+      <h1>Prix des métaux chez Nadal <span class="sous-titre">Narbonne</span></h1>
+      <!-- 1. Phrase-résumé, remplie par js/app.js -->
+      <p id="resume" class="resume">Chargement des cours…</p>
+    </div>
+  </header>
+
+  <main id="contenu" class="conteneur" tabindex="-1">
+
+    <!-- Bandeau d'état réseau (hors ligne), annoncé aux lecteurs d'écran -->
+    <p id="etat-reseau" class="bandeau" role="status" hidden></p>
+
+    <!-- 2. Cartes par matière -->
+    <section aria-labelledby="titre-estimations">
+      <h2 id="titre-estimations">Prix estimés par matière</h2>
+      <p class="note">
+        <span class="etiquette etiquette-estime">Estimé</span> = calculé à partir des cours mondiaux.
+        <span class="etiquette etiquette-releve">Relevé</span> = vrai prix noté chez Nadal.
+      </p>
+      <ul id="cartes" class="cartes" role="list">
+        <!-- rempli par js/app.js -->
+      </ul>
+    </section>
+
+    <!-- 3. Graphique -->
+    <section aria-labelledby="titre-graphique">
+      <h2 id="titre-graphique">Évolution du cuivre et de l'aluminium</h2>
+      <fieldset class="choix-periode">
+        <legend>Période affichée</legend>
+        <label><input type="radio" name="periode" value="30" checked> 30 jours</label>
+        <label><input type="radio" name="periode" value="90"> 90 jours</label>
+      </fieldset>
+      <p class="note">Cours LME en €/kg, avant coefficient Nadal. Chaque métal a sa propre échelle.</p>
+      <div class="graphiques">
+        <figure class="figure-graphique">
+          <figcaption><h3 class="titre-graphique">Cuivre</h3></figcaption>
+          <div class="zone-graphique">
+            <canvas id="graphique-cuivre" role="img" aria-describedby="resume-cuivre" aria-label="Graphique de l'évolution du cuivre"></canvas>
+          </div>
+          <p id="resume-cuivre" class="resume-graphique"></p>
+        </figure>
+        <figure class="figure-graphique">
+          <figcaption><h3 class="titre-graphique">Aluminium</h3></figcaption>
+          <div class="zone-graphique">
+            <canvas id="graphique-aluminium" role="img" aria-describedby="resume-aluminium" aria-label="Graphique de l'évolution de l'aluminium"></canvas>
+          </div>
+          <p id="resume-aluminium" class="resume-graphique"></p>
+        </figure>
+      </div>
+      <details class="details-tableau">
+        <summary>Voir les données du graphique sous forme de tableau</summary>
+        <div class="tableau-defilant" tabindex="0" role="region" aria-label="Tableau des cours">
+          <table id="tableau-cours">
+            <caption>Cours LME, en €/kg</caption>
+            <thead><tr><th scope="col">Date</th><th scope="col">Cuivre</th><th scope="col">Aluminium</th></tr></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </details>
+    </section>
+
+    <!-- 4. Mes relevés -->
+    <section aria-labelledby="titre-releves">
+      <h2 id="titre-releves">Mes prix relevés chez Nadal</h2>
+
+      <!-- Message annoncé aux lecteurs d'écran (confirmations, erreurs) -->
+      <p id="annonce" class="annonce" role="status" aria-live="polite"></p>
+
+      <!-- Bloc affiché quand on n'est pas connecté -->
+      <div id="bloc-connexion" hidden>
+        <p>Vos relevés sont privés. Connectez-vous pour les voir et en ajouter : vous recevrez un lien par e-mail, sans mot de passe.</p>
+        <form id="form-connexion" novalidate>
+          <div class="champ">
+            <label for="email">Votre adresse e-mail</label>
+            <input id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-erreur">
+            <p id="email-erreur" class="erreur" hidden></p>
+          </div>
+          <button type="submit" class="bouton bouton-principal">Recevoir le lien de connexion</button>
+        </form>
+      </div>
+
+      <!-- Bloc affiché quand Supabase n'est pas encore configuré -->
+      <p id="bloc-local" class="bandeau" hidden>
+        La synchronisation n'est pas encore configurée (voir le README) : vos relevés sont gardés seulement sur cet appareil.
+      </p>
+
+      <!-- Bloc affiché quand on est connecté (ou en mode local) -->
+      <div id="bloc-releves" hidden>
+        <p id="compte" class="note"></p>
+
+        <h3>Ajouter un relevé</h3>
+        <form id="form-releve" novalidate>
+          <div class="champ">
+            <label for="matiere">Matière</label>
+            <select id="matiere" name="matiere" required aria-describedby="matiere-erreur"></select>
+            <p id="matiere-erreur" class="erreur" hidden></p>
+          </div>
+          <div class="champ">
+            <label for="date">Date du relevé</label>
+            <input id="date" name="date" type="date" required aria-describedby="date-erreur">
+            <p id="date-erreur" class="erreur" hidden></p>
+          </div>
+          <div class="champ">
+            <label for="prix">Prix payé par Nadal, en €/kg</label>
+            <p id="prix-aide" class="aide">Exemple : 7,45 (virgule ou point acceptés)</p>
+            <input id="prix" name="prix" type="text" inputmode="decimal" autocomplete="off" required aria-describedby="prix-aide prix-erreur">
+            <p id="prix-erreur" class="erreur" hidden></p>
+          </div>
+          <button type="submit" class="bouton bouton-principal">Enregistrer le relevé</button>
+        </form>
+
+        <h3>Historique de mes relevés</h3>
+        <p id="attente" class="bandeau" hidden></p>
+        <div class="tableau-defilant" tabindex="0" role="region" aria-labelledby="legende-releves">
+          <table id="tableau-releves">
+            <caption id="legende-releves">Mes relevés, du plus récent au plus ancien</caption>
+            <thead>
+              <tr><th scope="col">Matière et date</th><th scope="col">Prix</th><th scope="col"><span class="visuellement-cache">Action</span></th></tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+        <p id="aucun-releve" class="note" tabindex="-1" hidden>Aucun relevé pour l'instant.</p>
+
+        <h3>Sauvegarde</h3>
+        <div class="groupe-boutons">
+          <button type="button" id="export-csv" class="bouton">Exporter en CSV</button>
+          <button type="button" id="export-json" class="bouton">Exporter en JSON</button>
+          <label class="bouton bouton-fichier" for="import-json">Importer un fichier JSON</label>
+          <input type="file" id="import-json" accept="application/json,.json" class="fichier-cache">
+        </div>
+        <p><button type="button" id="deconnexion" class="bouton bouton-lien" hidden>Se déconnecter</button></p>
+      </div>
+    </section>
+
+    <!-- 5. Infos pratiques -->
+    <section aria-labelledby="titre-infos">
+      <h2 id="titre-infos">Infos pratiques : Nadal, centre de Narbonne</h2>
+      <address class="infos">
+        <p><strong>Adresse :</strong> Chemin de Barbaira, 11100 Narbonne</p>
+        <p><strong>Horaires :</strong> du lundi au vendredi, de 8 h à 11 h 45 et de 13 h 45 à 16 h 45</p>
+        <p><strong>Téléphone :</strong> 04 68 41 59 22</p>
+        <p class="groupe-boutons">
+          <a class="bouton bouton-principal" href="tel:+33468415922">Appeler Nadal<span class="visuellement-cache"> au 04 68 41 59 22</span></a>
+          <a class="bouton" href="https://www.openstreetmap.org/search?query=Chemin%20de%20Barbaira%2C%2011100%20Narbonne">Voir sur la carte<span class="visuellement-cache"> (OpenStreetMap)</span></a>
+        </p>
+      </address>
+    </section>
+
+    <!-- 6. Explications -->
+    <section aria-labelledby="titre-source">
+      <h2 id="titre-source">D'où viennent ces chiffres ?</h2>
+      <div class="encadre">
+        <p>Nadal ne publie pas ses prix. Les prix <strong>estimés</strong> partent des cours officiels du London Metal Exchange (LME, « Cash-Settlement », publiés par westmetall.com), convertis en €/kg avec le taux de change officiel du LME, puis multipliés par un coefficient propre à chaque matière (par exemple 0,82 pour le cuivre dénudé). L'inox et la ferraille ont un prix fixe.</p>
+        <p>Ce sont des ordres de grandeur : le prix réel dépend de la qualité, de la quantité et du jour. Seuls les prix marqués <strong>« Relevé »</strong> ont été réellement notés chez Nadal.</p>
+        <p id="derniere-maj"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pied conteneur">
+    <p>Site personnel, sans lien avec l'entreprise Nadal. Cours : westmetall.com (LME).</p>
+  </footer>
+
+  <!-- Fenêtre de confirmation avant suppression -->
+  <dialog id="dialogue-suppression" aria-labelledby="dialogue-titre" aria-describedby="dialogue-texte">
+    <form method="dialog">
+      <h2 id="dialogue-titre">Supprimer ce relevé ?</h2>
+      <p id="dialogue-texte"></p>
+      <div class="groupe-boutons">
+        <button value="annuler" class="bouton" autofocus>Annuler</button>
+        <button value="supprimer" class="bouton bouton-danger">Supprimer</button>
+      </div>
+    </form>
+  </dialog>
+
+  <script src="js/vendor/chart.umd.min.js" defer></script>
+  <script src="js/vendor/supabase.js" defer></script>
+  <script src="js/config.js" defer></script>
+  <script src="js/format.js" defer></script>
+  <script src="js/graphique.js" defer></script>
+  <script src="js/releves.js" defer></script>
+  <script src="js/app.js" defer></script>
+</body>
+</html>

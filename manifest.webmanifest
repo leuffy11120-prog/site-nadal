@@ -1,0 +1,16 @@
+{
+  "name": "Prix des métaux chez Nadal",
+  "short_name": "Prix Nadal",
+  "description": "Estimations et relevés des prix de rachat des métaux chez Nadal, Narbonne.",
+  "lang": "fr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0b3d6b",
+  "icons": [
+    { "src": "icons/icone-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icone-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icone-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

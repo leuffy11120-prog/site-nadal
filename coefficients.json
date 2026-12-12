@@ -1,0 +1,14 @@
+{
+  "_aide": "Estimation au comptoir = cours LME en €/kg × coef. Pour 'prixFixe', le prix est fixe en €/kg. Modifiez seulement les nombres (point décimal obligatoire ici, ex. 0.82).",
+  "matieres": [
+    { "id": "cuivre-denude", "nom": "Cuivre dénudé (millberry)", "base": "cuivre", "coef": 0.82 },
+    { "id": "cuivre-mele", "nom": "Cuivre mêlé (tuyaux)", "base": "cuivre", "coef": 0.77 },
+    { "id": "laiton", "nom": "Laiton", "base": "cuivre", "coef": 0.50 },
+    { "id": "radiateurs", "nom": "Radiateurs alu/cuivre", "base": "cuivre", "coef": 0.28 },
+    { "id": "aluminium", "nom": "Aluminium", "base": "aluminium", "coef": 0.66 },
+    { "id": "plomb", "nom": "Plomb", "base": "plomb", "coef": 0.55 },
+    { "id": "zinc", "nom": "Zinc", "base": "zinc", "coef": 0.55 },
+    { "id": "inox", "nom": "Inox 18/8", "prixFixe": 0.81 },
+    { "id": "ferraille", "nom": "Ferraille", "prixFixe": 0.14 }
+  ]
+}
