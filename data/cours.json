@@ -1300,5 +1300,47 @@
   "usd_t": 3421.5,
   "eurusd": 1.0758,
   "eur_kg": 3.1804
+ },
+ {
+  "date": "2026-12-15",
+  "metal": "aluminium",
+  "usd_t": 2770,
+  "eurusd": 1.0734,
+  "eur_kg": 2.5806
+ },
+ {
+  "date": "2026-12-15",
+  "metal": "cuivre",
+  "usd_t": 11510.5,
+  "eurusd": 1.0734,
+  "eur_kg": 10.7234
+ },
+ {
+  "date": "2026-12-15",
+  "metal": "etain",
+  "usd_t": 40250,
+  "eurusd": 1.0734,
+  "eur_kg": 37.4977
+ },
+ {
+  "date": "2026-12-15",
+  "metal": "nickel",
+  "usd_t": 14830,
+  "eurusd": 1.0734,
+  "eur_kg": 13.8159
+ },
+ {
+  "date": "2026-12-15",
+  "metal": "plomb",
+  "usd_t": 1835,
+  "eurusd": 1.0734,
+  "eur_kg": 1.7095
+ },
+ {
+  "date": "2026-12-15",
+  "metal": "zinc",
+  "usd_t": 3401,
+  "eurusd": 1.0734,
+  "eur_kg": 3.1684
  }
 ]
